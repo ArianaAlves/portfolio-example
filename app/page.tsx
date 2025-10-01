@@ -16,6 +16,9 @@ export default function Home() {
             Olá! Sou um desenvolvedor web Full Stack. Estou sempre buscando aprender e crescer na minha carreira.
           </p>
         </div>
+        <div>
+          <p>Esse site está rodando: {process.env.ENV}</p>
+        </div>
       </div>
     </main>
   );
